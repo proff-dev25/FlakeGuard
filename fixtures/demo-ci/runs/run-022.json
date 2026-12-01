@@ -1,0 +1,28 @@
+{
+  "runId": "ci-2026-01-15-0022",
+  "startedAt": "2026-01-15T17:00:00Z",
+  "suite": "api",
+  "tests": [
+    {
+      "file": "tests/api/payments.spec.ts",
+      "name": "refunds within 30 days › applies fee",
+      "status": "failed",
+      "durationMs": 601,
+      "retries": 0
+    },
+    {
+      "file": "tests/api/users.spec.ts",
+      "name": "lists users with pagination",
+      "status": "passed",
+      "durationMs": 183,
+      "retries": 0
+    },
+    {
+      "file": "tests/api/webhooks.spec.ts",
+      "name": "verifies hmac signature",
+      "status": "passed",
+      "durationMs": 420,
+      "retries": 0
+    }
+  ]
+}

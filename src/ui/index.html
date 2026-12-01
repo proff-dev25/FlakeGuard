@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FlakeGuard — flaky test radar &amp; quarantine desk</title>
+  <link rel="stylesheet" href="styles.css?XTransformPort=__XT_PORT__" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <span class="brand-dot" aria-hidden="true"></span>
+      <span class="brand-name">FlakeGuard</span>
+      <span class="badge" id="version-badge">v0.2.0</span>
+    </div>
+    <nav class="tabs" id="tabs" role="tablist" aria-label="FlakeGuard tabs">
+      <button class="tab active" data-tab="dashboard" role="tab" type="button">Dashboard</button>
+      <button class="tab" data-tab="heatmap" role="tab" type="button">Heatmap</button>
+      <button class="tab" data-tab="quarantine" role="tab" type="button">Quarantine</button>
+      <button class="tab" data-tab="owners" role="tab" type="button">Owners</button>
+      <button class="tab" data-tab="trends" role="tab" type="button">Trends</button>
+      <button class="tab" data-tab="policy" role="tab" type="button">Policy</button>
+      <button class="tab" data-tab="history" role="tab" type="button">History</button>
+      <button class="tab" data-tab="docs" role="tab" type="button">Docs</button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <div id="error-banner" class="error-banner hidden">⚠ API unreachable — is the FlakeGuard server running?</div>
+    <section id="pane-dashboard" class="pane" role="tabpanel"></section>
+    <section id="pane-heatmap" class="pane hidden" role="tabpanel"></section>
+    <section id="pane-quarantine" class="pane hidden" role="tabpanel"></section>
+    <section id="pane-owners" class="pane hidden" role="tabpanel"></section>
+    <section id="pane-trends" class="pane hidden" role="tabpanel"></section>
+    <section id="pane-policy" class="pane hidden" role="tabpanel"></section>
+    <section id="pane-history" class="pane hidden" role="tabpanel"></section>
+    <section id="pane-docs" class="pane hidden" role="tabpanel"></section>
+  </main>
+
+  <footer class="site-footer">FlakeGuard v0.2.0 · MIT · Flaky tests are silent CI arson — track the arsonist · CLI ⇄ UI parity</footer>
+
+  <div id="drawer-overlay" class="drawer-overlay hidden"></div>
+  <aside id="drawer" class="drawer hidden" aria-label="Test detail drawer"></aside>
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+
+  <script>window.XT_PORT = __XT_PORT__;</script>
+  <script src="app.js?XTransformPort=__XT_PORT__"></script>
+</body>
+</html>

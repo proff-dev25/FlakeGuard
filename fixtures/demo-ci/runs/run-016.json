@@ -1,0 +1,21 @@
+{
+  "runId": "ci-2026-01-12-0016",
+  "startedAt": "2026-01-12T17:00:00Z",
+  "suite": "e2e",
+  "tests": [
+    {
+      "file": "tests/e2e/checkout-flow.spec.ts",
+      "name": "completes a purchase end to end",
+      "status": "failed",
+      "durationMs": 39729,
+      "retries": 2
+    },
+    {
+      "file": "tests/e2e/login-flow.spec.ts",
+      "name": "session persists across reload",
+      "status": "passed",
+      "durationMs": 22495,
+      "retries": 0
+    }
+  ]
+}

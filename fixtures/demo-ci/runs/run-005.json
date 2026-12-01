@@ -1,0 +1,35 @@
+{
+  "runId": "ci-2026-01-07-0005",
+  "startedAt": "2026-01-07T09:00:00Z",
+  "suite": "web",
+  "tests": [
+    {
+      "file": "tests/checkout.spec.ts",
+      "name": "pay with card › succeeds",
+      "status": "passed",
+      "durationMs": 888,
+      "retries": 0
+    },
+    {
+      "file": "tests/auth.spec.ts",
+      "name": "login with valid credentials",
+      "status": "passed",
+      "durationMs": 334,
+      "retries": 4
+    },
+    {
+      "file": "tests/auth.spec.ts",
+      "name": "registers a new user",
+      "status": "passed",
+      "durationMs": 254,
+      "retries": 0
+    },
+    {
+      "file": "tests/experiments/chaos.spec.ts",
+      "name": "kills a pod gracefully",
+      "status": "failed",
+      "durationMs": 5619,
+      "retries": 0
+    }
+  ]
+}

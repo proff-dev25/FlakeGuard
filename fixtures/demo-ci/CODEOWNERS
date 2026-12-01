@@ -1,0 +1,8 @@
+# FlakeGuard demo CODEOWNERS — who owns the flake debt.
+# Format: <pattern> <@owner> [...] — last match wins, like GitHub.
+# tests/experiments/ is deliberately left unmapped → F005 (flake debt with no owner).
+tests/checkout.spec.ts        @payments
+tests/auth.spec.ts            @web
+tests/search.spec.ts          @web
+tests/api/                    @platform
+tests/e2e/                    @platform

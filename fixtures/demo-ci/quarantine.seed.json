@@ -1,0 +1,23 @@
+{
+  "comment": "Seeded quarantine ledger for the demo fixture. Expiry is judged against the frozen demo clock (DEMO_AS_OF 2026-02-01 in src/engine/paths.ts): the first entry (expires 2026-01-03) is expired → F003; the second is pinned to 2099 and stays active.",
+  "entries": [
+    {
+      "testKey": "tests/experiments/chaos.spec.ts › kills a pod gracefully",
+      "reason": "manual: recurring infra kills under investigation — 1-day time-box",
+      "score": 45,
+      "rule": "manual",
+      "createdAt": "2026-01-02T10:00:00.000Z",
+      "expiresAt": "2026-01-03T10:00:00.000Z",
+      "active": true
+    },
+    {
+      "testKey": "tests/api/users.spec.ts › lists users with pagination",
+      "reason": "manual: suspected perf regression — bench suite re-run pending",
+      "score": 0,
+      "rule": "manual",
+      "createdAt": "2026-01-15T09:30:00.000Z",
+      "expiresAt": "2099-12-31T23:59:59.000Z",
+      "active": true
+    }
+  ]
+}
